@@ -1,0 +1,9 @@
+'text
+
+google-genai
+
+edge-tts
+
+pygame-ce
+
+python-dotenv
