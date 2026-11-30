@@ -1,4 +1,3 @@
-![Capa do Projeto Peikes](assets1795829258784.jpg)
 Peikes — Sua voz, sua liberdade
 O Peikes é um assistente inteligente desenvolvido em Python 3.12 para promover autonomia e acessibilidade a pessoas com deficiência visual ou baixa visão. Com interface de alto contraste e operação focada em voz, o sistema combina processamento local offline com inteligência artificial na nuvem.
 
