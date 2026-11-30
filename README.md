@@ -1,5 +1,10 @@
 <img width="1024" height="559" alt="WhatsApp Image 2026-11-30 at 00 12 05" src="https://github.com/user-attachments/assets/d5da1531-f527-41ac-b167-f4859d19fc4a" />
 
+Vídeo de Apresentação — Hacker Brasil 2026
+Confira na prática como o Peikes promove autonomia para pessoas com deficiência visual por meio de leitura de PDF offline, navegação por trajeto e comandos de voz com arquitetura híbrida:
+👉 Assistir à demonstração no YouTube:https://youtube.com/shorts/223CAZ7IjPc?feature=shared
+
+
 # Peikes — Assistente Inteligente de Acessibilidade Controlado por Voz
 
 > *"Sua voz, sua liberdade"*
