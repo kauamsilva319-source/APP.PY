@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 load_dotenv()
 print(os.getenv("GEMINI_API_KEY"))
 from google import genai
-client = genai.Client(api_key="")
+client = genai.Client(api_key="sua_chave_aqui")
 from PIL import Image
 from google.genai import types
 import asyncio
