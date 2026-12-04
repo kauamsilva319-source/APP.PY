@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peikes - Assistente Inteligente de Acessibilidade</title>
+<style>
+:root {
+--bg-color: #ffffff;
+--text-color: #111111;
+--accent-color: #ff0055;
+--card-bg: #f9f9f9;
+--nav-bg: #333333;
+--nav-text: #ffffff;
+--highlight-bg: #fff038;
+--highlight-text: #000000;
+}
+body.high-contrast {
+--bg-color: #000000;
+--text-color: #ffffff;
+--accent-color: #ffff00;
+--card-bg: #000000;
+--nav-bg: #000000;
+--nav-text: #ffff00;
+--highlight-bg: #ffff00;
+--highlight-text: #000000;
+}
+body.font-large {
+font-size: 1.25rem;
+}
+body.font-larger {
+font-size: 1.5rem;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: var(--bg-color);
+color: var(--text-color);
+margin: 0;
+padding: 0;
+transition: background-color 0.3s, color 0.3s;
+}
+header {
+background-color: var(--nav-bg);
+color: var(--nav-text);
+padding: 1rem 0;
+position: sticky;
+top: 0;
+z-index: 1000;
+border-bottom: 2px solid var(--accent-color);
+}
+nav {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 1rem;
+}
+.logo {
+font-weight: bold;
+font-size: 1.5rem;
+color: var(--nav-text);
+}
+.nav-controls {
+display: flex;
+gap: 0.5rem;
+}
+button {
+padding: 0.5rem 1rem;
+font-size: 1rem;
+cursor: pointer;
+border: 2px solid var(--nav-text);
+background-color: var(--nav-bg);
+color: var(--nav-text);
+font-weight: bold;
+}
+body.high-contrast button {
+border-color: #ffff00;
+}
+button.highlight {
+background-color: var(--highlight-bg);
+color: var(--highlight-text);
+border-color: var(--highlight-bg);
+}
+.hero {
+text-align: center;
+padding: 3rem 1rem;
+background-color: var(--bg-color);
+}
+h1 {
+font-size: 3rem;
+margin-bottom: 0.5rem;
+color: var(--text-color);
+}
+.tagline {
+font-size: 1.5rem;
+margin-bottom: 2rem;
+color: #666;
+}
+body.high-contrast .tagline {
+color: #cccccc;
+}
+.features {
+max-width: 1200px;
+margin: 0 auto 3rem;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+padding: 0 1rem;
+}
+.card {
+background-color: var(--card-bg);
+border: 3px solid var(--text-color);
+padding: 1.5rem;
+border-radius: 8px;
+}
+body.high-contrast .card {
+border-color: #ffff00;
+}
+.card h2 {
+margin-top: 0;
+color: var(--accent-color);
+}
+footer {
+text-align: center;
+padding: 2rem;
+background-color: var(--nav-bg);
+color: var(--nav-text);
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">Peikes</div>
+<div class="nav-controls">
+<button onclick="changeFontSize('reset')">A</button>
+<button onclick="changeFontSize('large')">A+</button>
+<button class="highlight" onclick="toggleHighContrast()">Alto Contraste</button>
+</div>
+</nav>
+</header>
+<div class="hero">
+<h1>Sua voz, sua liberdade</h1>
+<p class="tagline">Assistente Inteligente de Acessibilidade</p>
+</div>
+<div class="features">
+<div class="card">
+<h2>Arquitetura do Sistema</h2>
+<p>Backend robusto com integração de APIs de IA para processamento de linguagem natural e visão computacional, garantindo respostas rápidas e seguras.</p>
+</div>
+<div class="card">
+<h2>Recursos de Acessibilidade</h2>
+<p>Conversão de texto em voz (TTS) e voz em texto (STT) de alta precisão, projetados para navegação intuitiva e suporte completo a leitores de tela.</p>
+</div>
+<div class="card">
+<h2>Impacto e Funcionalidade</h2>
+<p>Focado na autonomia do usuário, permitindo a leitura de documentos, identificação de objetos e interação fluida através de comandos de voz.</p>
+</div>
+</div>
+<footer>
+<p>© 2026 Peikes. Desenvolvido para o Hack Brasil.</p>
+</footer>
+<script>
+function toggleHighContrast() {
+document.body.classList.toggle('high-contrast');
+}
+function changeFontSize(size) {
+document.body.classList.remove('font-large', 'font-larger');
+if (size === 'large') {
+document.body.classList.add('font-large');
+} else if (size === 'larger') {
+document.body.classList.add('font-larger');
+}
+}
+</script>
+</body>
+</html>
+
